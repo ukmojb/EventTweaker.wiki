@@ -5,8 +5,10 @@
 mods.eventtweaker.Minecraft
 ```
 
-## ZenSetters
+## ZenGetters 
 
-| ZenSetters|
-| :------- |
-|enableLighting()|
+| ZenGetters | type|
+| :------- | ------- |
+|getPlayer() | IPlayer |
+|getfps()| int |
+|isFullScreen()| bool |
